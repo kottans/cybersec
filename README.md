@@ -15,8 +15,6 @@ If you love Coursera and ok with Google:
 
 Some more materials: 
 
-https://github.com/failsafe-security/artex
-
 https://github.com/sbilly/awesome-security
 
 https://github.com/jassics/awesome-cybersecurity-learning-resources
